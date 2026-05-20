@@ -1,0 +1,3 @@
+# TaskPilot - Requirements
+# No external dependencies required - pure Python standard library
+# Python >= 3.8
